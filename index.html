@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHCOLOR | Professional Servis & Satış</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;900&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-red: #ff0000;
+            --deep-red: #990000;
+            --bg-black: #0a0a0a;
+            --card-black: #141414;
+            --text-gray: #a0a0a0;
+        }
+
+        * {
+            margin: 0; padding: 0; box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-black);
+            color: white;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Naviqasiya */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: rgba(10, 10, 10, 0.95);
+            border-bottom: 1px solid #222;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 24px;
+            font-weight: 900;
+            letter-spacing: 3px;
+        }
+
+        .logo span { color: var(--primary-red); }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover { color: var(--primary-red); }
+
+        /* Hero Bölməsi */
+        .hero {
+            height: 85vh;
+            display: flex;
+            align-items: center;
+            padding: 0 8%;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), 
+                        url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=1470');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-content { max-width: 800px; }
+
+        .hero h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 4rem;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 span {
+            color: var(--primary-red);
+            display: block;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-gray);
+            margin-bottom: 35px;
+            max-width: 600px;
+        }
+
+        .btn-group { display: flex; gap: 20px; }
+
+        .btn {
+            padding: 15px 40px;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.4s;
+            border-radius: 2px;
+        }
+
+        .btn-red { background: var(--primary-red); color: white; }
+        .btn-red:hover { background: var(--deep-red); box-shadow: 0 0 20px var(--primary-red); }
+
+        .btn-outline { border: 1px solid white; color: white; }
+        .btn-outline:hover { background: white; color: black; }
+
+        /* Servislər və Satış (Industrial Grid) */
+        .section { padding: 100px 8%; }
+
+        .section-header {
+            margin-bottom: 60px;
+            border-left: 5px solid var(--primary-red);
+            padding-left: 20px;
+        }
+
+        .section-header h2 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.5rem;
+            text-transform: uppercase;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--card-black);
+            padding: 40px;
+            border: 1px solid #1f1f1f;
+            transition: 0.4s;
+            position: relative;
+        }
+
+        .card:hover {
+            border-color: var(--primary-red);
+            transform: translateY(-10px);
+        }
+
+        .card h3 {
+            font-family: 'Orbitron', sans-serif;
+            margin-bottom: 15px;
+            color: var(--primary-red);
+        }
+
+        .card p { color: var(--text-gray); font-size: 0.95rem; }
+
+        .card .icon {
+            font-size: 40px;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .btn-group { flex-direction: column; }
+        }
+    </style>
+</head>
+<script type="text/javascript">
+  (function(d, t) {
+      var v = d.createElement(t), s = d.getElementsByTagName(t)[0];
+      v.onload = function() {
+        window.voiceflow.chat.load({
+          verify: { projectID: '69ab485ed1a25aeb0a6bebbc' },
+          url: 'https://general-runtime.voiceflow.com',
+          versionID: 'production',
+          voice: {
+            url: "https://runtime-api.voiceflow.com"
+          }
+        });
+      }
+      v.src = "https://cdn.voiceflow.com/widget-next/bundle.mjs"; v.type = "text/javascript"; s.parentNode.insertBefore(v, s);
+  })(document, 'script');
+</script>
+<body>
+
+    <nav>
+        <div class="logo">TECH<span>COLOR</span></div>
+        <div class="nav-links">
+            <a href="#">Satış</a>
+            <a href="#">Servis</a>
+            <a href="#">Ehtiyat Hissələri</a>
+            <a href="#">Əlaqə</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Reklam Texnikası <span>Servis & Satış</span></h1>
+            <p>Printerlərin, lazer aparatlarının və CNC maşınlarının zəmanətli təmiri və yüksək keyfiyyətli avadanlıqların satışı.</p>
+            <div class="btn-group">
+                <a href="#" class="btn btn-red">Avadanlıqlara Bax</a>
+                <a href="#" class="btn btn
